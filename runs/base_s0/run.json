@@ -1,0 +1,32 @@
+{
+ "name": "base_s0",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "data": "data/pothole/data.yaml",
+  "epochs": 30,
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "seed": 0,
+  "device": "0",
+  "plots": true
+ },
+ "data_sha256": "835d9ad25db123d1c82434b277ab82da05774e6e88652138337bbfde3752be50",
+ "data_splits_sha256": {
+  "train": "08cb423f7fe31c5da2604c4106ea5994f3b055d9971ee9fb091587bed3aa0e01",
+  "val": "7fcab9fb1bfae6a12f45cc57c94785ae3ce5ffd54d0587015f318481c008a512"
+ },
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.226",
+  "device": "Tesla T4",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "git": "e077e8a-dirty"
+ },
+ "minutes": 1.44
+}

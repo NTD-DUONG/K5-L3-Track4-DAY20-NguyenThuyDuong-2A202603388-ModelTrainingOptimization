@@ -1,0 +1,28 @@
+{
+ "metric": "map50_95",
+ "split": "val",
+ "seeds": [
+  0,
+  1
+ ],
+ "a": [
+  0.34873340768939587,
+  0.379962667900304
+ ],
+ "b": [
+  0.42560186958656204,
+  0.3177535793852444
+ ],
+ "diff": [
+  0.07687,
+  -0.06221
+ ],
+ "mean": 0.00733,
+ "min_max": [
+  -0.06221,
+  0.07687
+ ],
+ "ci95": null,
+ "p_signflip": 1.0,
+ "verdict": "not enough evidence either way: the interval crosses 0 (this is NOT 'the same')"
+}
